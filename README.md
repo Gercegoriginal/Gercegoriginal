@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hey there 👋
 
-<!--
-**Gercegoriginal/Gercegoriginal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer and hardware tinkerer focused on bringing PC games to Android, reverse engineering, and building self-hosted tools.
 
-Here are some ideas to get you started:
+#### 🔧 What I work on
+- **Android Game Porting:** Porting RPG Maker and indie PC titles to Android using `mkxp-z`, custom touch overlays, and native SDL2/gamepad bridges.
+- **Android Modding & RE:** APK decompilation, smali patching, localization fixes, and custom ROM/recovery setups.
+- **Python & Automation:** Developing Telegram bots, AI integrations, and utility scripts.
+- **Linux & Networking:** VPS administration (Debian, Arch, CentOS), Docker, OpenWrt, and self-hosted proxy/tunneling setups.
+- **Hardware:** Micro-soldering, console modding (Nintendo Switch, PS3/PS4), custom PC builds, and ESP32/LoRa DIY projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠 Tech & Tools
+`Python` • `Ruby` • `Java` • `Bash` • `Linux` • `Docker` • `mkxp-z` • `SDL2` • `GitHub Actions` • `ESP32`
